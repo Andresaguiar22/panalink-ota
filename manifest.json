@@ -1,26 +1,14 @@
 {
-  "versionCode": 207,
-  "versionName": "v1.5.38",
-  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.5.38/Panalink-v1.5.38.apk",
-  "sha256": "8feb8bb20ab3418d6e9b082a7a3aebbf832c044b0bbd128c892966eac99f2076",
+  "versionCode": 208,
+  "versionName": "v1.5.40",
+  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.5.40/Panalink-v1.5.40.apk",
+  "sha256": "83cfa93d95f0a700bb0e67b64d3319754d2985219e075215f05f7183cc395fb0",
   "mandatory": false,
-  "minimumSupportedVersionCode": 206,
+  "minimumSupportedVersionCode": 207,
   "changelog": [
-    "Chat grupal completo: crea grupos, anade o quita miembros y asigna roles.",
-    "Burbujas de grupo estilo WhatsApp con nombre y color propio de cada participante.",
-    "Notificaciones ricas con avatar, miniatura, burbuja y respuesta rapida.",
-    "Selector de tono de notificacion: 15 tonos, tono del telefono o un audio de tu galeria.",
-    "Historias con audiencia Todos y visibilidad global de PanaLink Oficial.",
-    "Bandeja privada del autor en historias: comentarios, reacciones, me gusta y vistas.",
-    "Editor de Reels estilo CapCut: subtitulos con IA y plantillas, transiciones y audio por clip.",
-    "Prepublicacion con descripcion, hashtags y destino (Reels / Historia / Muro).",
-    "Album de fotos con musica: elige cancion y recorta el tramo; la barra avanza con la musica.",
-    "Muro: miniaturas reales, reacciones con mantener pulsado y carrusel de sugerencias.",
-    "Batalla PK real en directos y nuevos regalos animados con audio.",
-    "Salas de voz con colgantes, entradas y fondos animados que duran dias.",
-    "Racha diaria con recompensas: monedas y marcos de avatar por 3, 7, 14, 30, 60, 100, 180 y 365 dias.",
-    "Cine y Pana TV con filtro de canales que realmente emiten y logos reparados.",
-    "Recuperacion de contrasena con codigo de 6 digitos y sesion unica por cuenta.",
-    "Sistema de carga con particulas y arranque mas rapido del feed."
+    "Corregido el registro y la conexion en Android 7 a 11: la cadena de certificados de Supabase cerraba en GTS Root R4, que esos equipos no traen en su almacen.",
+    "La app ahora incluye esa raiz publica de Google y la suma a las del sistema (no sustituye ninguna).",
+    "Los errores de conexion segura se muestran en lenguaje claro en vez del stacktrace.",
+    "El CI de GitHub deja de ejecutarse en cada push para no agotar la cuota de Actions."
   ]
 }
