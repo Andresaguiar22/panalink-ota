@@ -1,14 +1,20 @@
 {
-  "versionCode": 208,
-  "versionName": "v1.5.40",
-  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.5.40/Panalink-v1.5.40.apk",
-  "sha256": "83cfa93d95f0a700bb0e67b64d3319754d2985219e075215f05f7183cc395fb0",
+  "versionCode": 209,
+  "versionName": "v1.5.41",
+  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.5.41/Panalink-v1.5.41.apk",
+  "sha256": "8f5e33c140f187a1cc10ac02d1f664b8a536e80aef9b38cd5c5c53bcb83d422e",
   "mandatory": false,
-  "minimumSupportedVersionCode": 207,
+  "minimumSupportedVersionCode": 208,
   "changelog": [
-    "Corregido el registro y la conexion en Android 7 a 11: la cadena de certificados de Supabase cerraba en GTS Root R4, que esos equipos no traen en su almacen.",
-    "La app ahora incluye esa raiz publica de Google y la suma a las del sistema (no sustituye ninguna).",
-    "Los errores de conexion segura se muestran en lenguaje claro en vez del stacktrace.",
-    "El CI de GitHub deja de ejecutarse en cada push para no agotar la cuota de Actions."
+    "Directos: el espectador se suscribe a la camara del anfitrion aunque la publicacion llegue antes de entrar, y engancha el video en cuanto aparece.",
+    "Directos: si la emision ya termino se muestra 'Live finalizado' con la foto en gris y el boton Salir, en vez de 'Reconectando...' sin fin.",
+    "Directos: el aviso explica el motivo real (anfitrion no conectado, camara apagada o conectando).",
+    "Directos: pausa real al pasar la app a segundo plano o entrar una llamada, con reanudacion al volver.",
+    "Salas de voz: presencia real con heartbeat; se cierran los miembros fantasma que dejaban la sala como 'En Vivo' sin nadie.",
+    "Salas de voz: candado visible en salas privadas y pantalla de acceso cuando la sala lo requiere.",
+    "Salas de voz: sin refrescos duplicados al abrir el navegador de salas y el chat anclado al fondo.",
+    "Videollamada: recuadro mas grande, arrastrable, intercambiable y pantalla siempre encendida.",
+    "Muro: la vista previa del video llena la tarjeta en vez de dejar franjas negras.",
+    "Centro de Control: corregido el doble margen lateral y los textos duplicados."
   ]
 }
