@@ -1,20 +1,11 @@
 {
-  "versionCode": 209,
-  "versionName": "v1.5.41",
-  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.5.41/Panalink-v1.5.41.apk",
-  "sha256": "8f5e33c140f187a1cc10ac02d1f664b8a536e80aef9b38cd5c5c53bcb83d422e",
+  "versionCode": 210,
+  "versionName": "v1.5.42",
+  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.5.42/Panalink-v1.5.42.apk",
+  "sha256": "84f25cb6f0e2d147f6bc35cbd50c2da8b2e5354109216aaf98685a01723d82a9",
   "mandatory": false,
-  "minimumSupportedVersionCode": 208,
+  "minimumSupportedVersionCode": 209,
   "changelog": [
-    "Directos: el espectador se suscribe a la camara del anfitrion aunque la publicacion llegue antes de entrar, y engancha el video en cuanto aparece.",
-    "Directos: si la emision ya termino se muestra 'Live finalizado' con la foto en gris y el boton Salir, en vez de 'Reconectando...' sin fin.",
-    "Directos: el aviso explica el motivo real (anfitrion no conectado, camara apagada o conectando).",
-    "Directos: pausa real al pasar la app a segundo plano o entrar una llamada, con reanudacion al volver.",
-    "Salas de voz: presencia real con heartbeat; se cierran los miembros fantasma que dejaban la sala como 'En Vivo' sin nadie.",
-    "Salas de voz: candado visible en salas privadas y pantalla de acceso cuando la sala lo requiere.",
-    "Salas de voz: sin refrescos duplicados al abrir el navegador de salas y el chat anclado al fondo.",
-    "Videollamada: recuadro mas grande, arrastrable, intercambiable y pantalla siempre encendida.",
-    "Muro: la vista previa del video llena la tarjeta en vez de dejar franjas negras.",
-    "Centro de Control: corregido el doble margen lateral y los textos duplicados."
+    "Se mejoraron las funciones para la estabilidad de la aplicación."
   ]
 }
