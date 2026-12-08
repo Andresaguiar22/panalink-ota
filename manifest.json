@@ -1,11 +1,14 @@
 {
-  "versionCode": 210,
-  "versionName": "v1.5.42",
-  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.5.42/Panalink-v1.5.42.apk",
-  "sha256": "84f25cb6f0e2d147f6bc35cbd50c2da8b2e5354109216aaf98685a01723d82a9",
+  "versionCode": 521,
+  "versionName": "v1.6.34",
+  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.6.34/Panalink-v1.6.34.apk",
+  "sha256": "217f4e6a81fe2c23e6c67231becd26b71c5ea46c85f9d1982d62093f2eca5d24",
   "mandatory": false,
-  "minimumSupportedVersionCode": 209,
+  "minimumSupportedVersionCode": 210,
   "changelog": [
-    "Se mejoraron las funciones para la estabilidad de la aplicación."
+    "Nuevos sonidos de la app: notificación, mensajes, notas de voz y tono de llamada.",
+    "El selector de tonos estrena sonidos nuevos.",
+    "Corrección: los avisos con la app cerrada ya no se pierden al cambiar de canal.",
+    "Estabilidad general de la aplicación."
   ]
 }
