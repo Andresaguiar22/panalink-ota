@@ -1,15 +1,16 @@
 {
-  "versionCode": 523,
-  "versionName": "1.6.35",
-  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.6.35/Panalink-v1.6.35.apk",
-  "sha256": "d2e430d8d2de6861c2dcbae5a63a144fafbed4711f87fcb5b492ddf566813d30",
+  "versionCode": 524,
+  "versionName": "1.6.36",
+  "downloadUrl": "https://github.com/Andresaguiar22/panalink-ota/releases/download/v1.6.36/Panalink-v1.6.36.apk",
+  "sha256": "df68b9a7dd5e048afa00ac2c54f10d68ac11e3db757295df7804b5b99a3aefbc",
   "mandatory": false,
-  "minimumSupportedVersionCode": 210,
+  "minimumSupportedVersionCode": 523,
   "changelog": [
-    "Notificaciones y llamadas vuelven a sonar correctamente.",
-    "Arreglado el aviso con la app cerrada: ya no se pierden los mensajes.",
-    "Los GIFs y stickers cargan sin fallos.",
-    "Nuevos sonidos: notificación, mensajes, notas de voz y tono de llamada.",
-    "Estabilidad general de la aplicación."
+    "Reacciones en los mensajes: mantén pulsado un mensaje y elige un emoji; se ve pegada a la burbuja.",
+    "Toca tu propia reacción para quitarla; toca otra para cambiarla.",
+    "El otro usuario ve tu reacción al instante, también al volver a abrir el chat.",
+    "Aviso cuando alguien reacciona a tu mensaje: al tocarlo se abre la conversación.",
+    "Nuevo en el menú del mensaje: Quitar mi reacción.",
+    "Incluye las correcciones recientes del chat (mensaje enviado ya no queda bajo el teclado, nombre y foto estables) y el icono de sonido del Muro sincronizado."
   ]
 }
